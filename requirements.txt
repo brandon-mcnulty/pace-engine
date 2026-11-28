@@ -1,0 +1,4 @@
+flask
+garmin-fit-sdk
+requests
+garminconnect

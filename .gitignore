@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+fit_files/*.fit
+fit_files/weather_cache.json
+fit_files/metadata.json
+races.json
+.garminconnect/
